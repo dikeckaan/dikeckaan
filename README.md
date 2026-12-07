@@ -156,12 +156,12 @@ Turn a pocket 5G MiFi into a real Linux box: full distro, your own packages, VPN
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [postmarketOS (unofficial) for the OnePlus Nord, kernel 7.4-rc5](https://github.com/dikeckaan/nord-linux/releases/tag/pmos-7.4-rc5-20261204) in [dikeckaan/nord-linux](https://github.com/dikeckaan/nord-linux)
-2. ❗ Opened issue [#1](https://github.com/lazybrar/avicii-mainline/issues/1) in [lazybrar/avicii-mainline](https://github.com/lazybrar/avicii-mainline)
-3. 🚀 Published release [Dikec DPI v1.4.0 · Windows](https://github.com/dikeckaan/DikecDPI/releases/tag/v1.4.0) in [dikeckaan/DikecDPI](https://github.com/dikeckaan/DikecDPI)
-4. 🚀 Published release [Dikec DPI v1.3.5](https://github.com/dikeckaan/DikecDPI/releases/tag/v1.3.5) in [dikeckaan/DikecDPI](https://github.com/dikeckaan/DikecDPI)
-5. 🚀 Published release [Awake Mac 1.2.0](https://github.com/dikeckaan/AwakeMAC/releases/tag/v1.2.0) in [dikeckaan/AwakeMAC](https://github.com/dikeckaan/AwakeMAC)
-6. 🚀 Published release [Dikec DPI v1.3.4](https://github.com/dikeckaan/DikecDPI/releases/tag/v1.3.4) in [dikeckaan/DikecDPI](https://github.com/dikeckaan/DikecDPI)
+1. 💪 Opened PR [#519](https://github.com/dikeckaan/mu300-linux/pull/519) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
+2. 💪 Opened PR [#518](https://github.com/dikeckaan/mu300-linux/pull/518) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
+3. 💪 Opened PR [#517](https://github.com/dikeckaan/mu300-linux/pull/517) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
+4. 🗣 Commented on [#503](https://github.com/dikeckaan/mu300-linux/pull/503#issuecomment-7486747641) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
+5. 💪 Opened PR [#516](https://github.com/dikeckaan/mu300-linux/pull/516) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
+6. 🗣 Commented on [#454](https://github.com/dikeckaan/mu300-linux/pull/454#issuecomment-7486684177) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
 <!--END_SECTION:activity-->
 
 ## 💖 Support
