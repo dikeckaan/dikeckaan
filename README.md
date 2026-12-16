@@ -62,7 +62,7 @@ Turn a pocket 5G MiFi into a real Linux box: full distro, your own packages, VPN
 <!-- TOP-REPOS:START -->
 | # | Project | Description | ⭐ Stars | 🍴 Forks | Language |
 |:-:|---|---|:-:|:-:|---|
-| 1 | [**mu300-linux**](https://github.com/dikeckaan/mu300-linux) | Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc… | 1125 | 181 | C |
+| 1 | [**mu300-linux**](https://github.com/dikeckaan/mu300-linux) | Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc… | 1137 | 183 | C |
 | 2 | [**zte-f50-toolkit**](https://github.com/dikeckaan/zte-f50-toolkit) | ZTE F50 (5G MiFi) flashing toolkit — B09 downgrade, root, BL unlock, IMEI patch. Built on a custom spd_dump f… | 61 | 13 | C |
 | 3 | [**mu300-linux-vpn**](https://github.com/dikeckaan/mu300-linux-vpn) | VPN toolkit for MU300 Linux (ZTE F50 / U30 Air): one command for Xray, sing-box, mihomo, WireGuard and OpenVP… | 25 | 2 | Python |
 | 4 | [**MacOS-Workflow-VNC**](https://github.com/dikeckaan/MacOS-Workflow-VNC) | A free macOS desktop over VNC in about five minutes, on GitHub Actions with an ngrok tunnel. | 16 | 191 | Shell |
@@ -145,12 +145,12 @@ Turn a pocket 5G MiFi into a real Linux box: full distro, your own packages, VPN
 ## 🕒 Recently updated
 
 <!-- RECENT:START -->
-- [**dikeckaan.github.io**](https://github.com/dikeckaan/dikeckaan.github.io) — my web site <sub>· updated 2026-12-14</sub>
-- [**easy-vphone**](https://github.com/dikeckaan/easy-vphone) — Native macOS GUI for vphone-cli with VM management and an integrated IPA library <sub>· updated 2026-12-14</sub>
-- [**evren-army**](https://github.com/dikeckaan/evren-army) — EVREN LLM API için hibrit router LLM ve MCP ordusu (Claude Code, Codex, Claude Desktop) <sub>· updated 2026-12-13</sub>
-- [**mu300-linux**](https://github.com/dikeckaan/mu300-linux) — Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air… <sub>· updated 2026-12-13</sub>
-- [**v50-simmode**](https://github.com/dikeckaan/v50-simmode) — Magisk module: web panel to switch SIM mode and network mode on the ZTE V50 5G hotspot <sub>· updated 2026-12-12</sub>
-- [**swagger-dark-ui**](https://github.com/dikeckaan/swagger-dark-ui) — Dark-themed Swagger UI showcase — every OpenAPI 3.1 feature, live on GitHub Pages <sub>· updated 2026-12-11</sub>
+- [**dikeckaan.github.io**](https://github.com/dikeckaan/dikeckaan.github.io) — my web site <sub>· updated 2026-12-15</sub>
+- [**mu300-linux**](https://github.com/dikeckaan/mu300-linux) — Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air… <sub>· updated 2026-12-15</sub>
+- [**easy-vphone**](https://github.com/dikeckaan/easy-vphone) — Native macOS GUI for vphone-cli with VM management and an integrated IPA library <sub>· updated 2026-12-15</sub>
+- [**jwtforge**](https://github.com/dikeckaan/jwtforge) — Offline, single-file JWT workbench — decode, inspect, verify and sign JSON Web Tokens ent… <sub>· updated 2026-12-15</sub>
+- [**turk-role-exporter**](https://github.com/dikeckaan/turk-role-exporter) — Türkiye amatör telsiz röle verilerini cihaza özel CSV'ye çeviren web uygulaması — filtrel… <sub>· updated 2026-12-15</sub>
+- [**mf286r-telnet-openwrt-exploit**](https://github.com/dikeckaan/mf286r-telnet-openwrt-exploit) — This guide provides step-by-step instructions to enable Telnet access on the ZTE MF286R r… <sub>· updated 2026-12-15</sub>
 <!-- RECENT:END -->
 
 ## ⚡ Recent activity
