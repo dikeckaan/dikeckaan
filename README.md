@@ -62,13 +62,13 @@ Turn a pocket 5G MiFi into a real Linux box: full distro, your own packages, VPN
 <!-- TOP-REPOS:START -->
 | # | Project | Description | ⭐ Stars | 🍴 Forks | Language |
 |:-:|---|---|:-:|:-:|---|
-| 1 | [**mu300-linux**](https://github.com/dikeckaan/mu300-linux) | Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc… | 1137 | 183 | C |
+| 1 | [**mu300-linux**](https://github.com/dikeckaan/mu300-linux) | Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc… | 1138 | 185 | C |
 | 2 | [**zte-f50-toolkit**](https://github.com/dikeckaan/zte-f50-toolkit) | ZTE F50 (5G MiFi) flashing toolkit — B09 downgrade, root, BL unlock, IMEI patch. Built on a custom spd_dump f… | 61 | 13 | C |
 | 3 | [**mu300-linux-vpn**](https://github.com/dikeckaan/mu300-linux-vpn) | VPN toolkit for MU300 Linux (ZTE F50 / U30 Air): one command for Xray, sing-box, mihomo, WireGuard and OpenVP… | 25 | 2 | Python |
-| 4 | [**MacOS-Workflow-VNC**](https://github.com/dikeckaan/MacOS-Workflow-VNC) | A free macOS desktop over VNC in about five minutes, on GitHub Actions with an ngrok tunnel. | 16 | 191 | Shell |
+| 4 | [**MacOS-Workflow-VNC**](https://github.com/dikeckaan/MacOS-Workflow-VNC) | A free macOS desktop over VNC in about five minutes, on GitHub Actions with an ngrok tunnel. | 16 | 190 | Shell |
 | 5 | [**macjaro**](https://github.com/dikeckaan/macjaro) | MacOS theme for Manjaro Gnome or any Arch based Gnome | 15 | 2 | CSS |
-| 6 | [**easy-vphone**](https://github.com/dikeckaan/easy-vphone) | Native macOS GUI for vphone-cli with VM management and an integrated IPA library | 14 | 3 | Swift |
-| 7 | [**mu5358-linux**](https://github.com/dikeckaan/mu5358-linux) | OpenWrt on the ZTE U30 Pro (MU5358, UMS9632) 5G hotspot, next to Android, with its round screen as a control… | 14 | 2 | C |
+| 6 | [**mu5358-linux**](https://github.com/dikeckaan/mu5358-linux) | OpenWrt on the ZTE U30 Pro (MU5358, UMS9632) 5G hotspot, next to Android, with its round screen as a control… | 15 | 2 | C |
+| 7 | [**easy-vphone**](https://github.com/dikeckaan/easy-vphone) | Native macOS GUI for vphone-cli with VM management and an integrated IPA library | 14 | 3 | Swift |
 | 8 | [**f50-magisk-modules**](https://github.com/dikeckaan/f50-magisk-modules) | Index of Magisk modules for ZTE F50 (rooted Android, Unisoc UMS9620). Each module auto-updates via updateJson… | 7 | 1 | — |
 | 9 | [**internetmerge**](https://github.com/dikeckaan/internetmerge) | Bond multiple network links into faster total internet — cross-platform, Mac-first (Connectify Dispatcher sty… | 7 | 1 | Go |
 | 10 | [**magisk-zte-f50-statusbot**](https://github.com/dikeckaan/magisk-zte-f50-statusbot) | Telegram bot for ZTE F50 (rooted Android): status, AT, shell, ZTE perf, IMEI/SMS, tailscale toggle, speedtest… | 6 | 0 | Shell |
@@ -145,12 +145,12 @@ Turn a pocket 5G MiFi into a real Linux box: full distro, your own packages, VPN
 ## 🕒 Recently updated
 
 <!-- RECENT:START -->
-- [**dikeckaan.github.io**](https://github.com/dikeckaan/dikeckaan.github.io) — my web site <sub>· updated 2026-12-15</sub>
+- [**dikeckaan.github.io**](https://github.com/dikeckaan/dikeckaan.github.io) — my web site <sub>· updated 2026-12-16</sub>
+- [**evren-army**](https://github.com/dikeckaan/evren-army) — EVREN LLM API için hibrit router LLM ve MCP ordusu (Claude Code, Codex, Claude Desktop) <sub>· updated 2026-12-16</sub>
+- [**easy-vphone**](https://github.com/dikeckaan/easy-vphone) — Native macOS GUI for vphone-cli with VM management and an integrated IPA library <sub>· updated 2026-12-16</sub>
 - [**mu300-linux**](https://github.com/dikeckaan/mu300-linux) — Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air… <sub>· updated 2026-12-15</sub>
-- [**easy-vphone**](https://github.com/dikeckaan/easy-vphone) — Native macOS GUI for vphone-cli with VM management and an integrated IPA library <sub>· updated 2026-12-15</sub>
 - [**jwtforge**](https://github.com/dikeckaan/jwtforge) — Offline, single-file JWT workbench — decode, inspect, verify and sign JSON Web Tokens ent… <sub>· updated 2026-12-15</sub>
 - [**turk-role-exporter**](https://github.com/dikeckaan/turk-role-exporter) — Türkiye amatör telsiz röle verilerini cihaza özel CSV'ye çeviren web uygulaması — filtrel… <sub>· updated 2026-12-15</sub>
-- [**mf286r-telnet-openwrt-exploit**](https://github.com/dikeckaan/mf286r-telnet-openwrt-exploit) — This guide provides step-by-step instructions to enable Telnet access on the ZTE MF286R r… <sub>· updated 2026-12-15</sub>
 <!-- RECENT:END -->
 
 ## ⚡ Recent activity
