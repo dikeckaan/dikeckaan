@@ -156,12 +156,12 @@ Turn a pocket 5G MiFi into a real Linux box: full distro, your own packages, VPN
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#580](https://github.com/dikeckaan/mu300-linux/pull/580) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
-2. 💪 Opened PR [#580](https://github.com/dikeckaan/mu300-linux/pull/580) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
-3. 🎉 Merged PR [#579](https://github.com/dikeckaan/mu300-linux/pull/579) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
-4. 💪 Opened PR [#579](https://github.com/dikeckaan/mu300-linux/pull/579) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
-5. 🎉 Merged PR [#572](https://github.com/dikeckaan/mu300-linux/pull/572) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
-6. 🎉 Merged PR [#571](https://github.com/dikeckaan/mu300-linux/pull/571) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
+1. 🎉 Merged PR [#3](https://github.com/dikeckaan/bilgi-yarismasi/pull/3) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
+2. 🎉 Merged PR [#4](https://github.com/dikeckaan/bilgi-yarismasi/pull/4) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
+3. 💪 Opened PR [#4](https://github.com/dikeckaan/bilgi-yarismasi/pull/4) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
+4. 💪 Opened PR [#3](https://github.com/dikeckaan/bilgi-yarismasi/pull/3) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
+5. 🎉 Merged PR [#2](https://github.com/dikeckaan/bilgi-yarismasi/pull/2) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
+6. 💪 Opened PR [#2](https://github.com/dikeckaan/bilgi-yarismasi/pull/2) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
 <!--END_SECTION:activity-->
 
 ## 💖 Support
