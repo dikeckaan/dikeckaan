@@ -156,12 +156,12 @@ Turn a pocket 5G MiFi into a real Linux box: full distro, your own packages, VPN
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/dikeckaan/bilgi-yarismasi/pull/3) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
-2. 🎉 Merged PR [#4](https://github.com/dikeckaan/bilgi-yarismasi/pull/4) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
-3. 💪 Opened PR [#4](https://github.com/dikeckaan/bilgi-yarismasi/pull/4) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
-4. 💪 Opened PR [#3](https://github.com/dikeckaan/bilgi-yarismasi/pull/3) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
-5. 🎉 Merged PR [#2](https://github.com/dikeckaan/bilgi-yarismasi/pull/2) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
-6. 💪 Opened PR [#2](https://github.com/dikeckaan/bilgi-yarismasi/pull/2) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
+1. ❗ Opened issue [#12904](https://github.com/hagezi/dns-blocklists/issues/12904) in [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists)
+2. ❗ Opened issue [#5](https://github.com/jbaggs/doh-intel/issues/5) in [jbaggs/doh-intel](https://github.com/jbaggs/doh-intel)
+3. 🎉 Merged PR [#3](https://github.com/dikeckaan/bilgi-yarismasi/pull/3) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
+4. 🎉 Merged PR [#4](https://github.com/dikeckaan/bilgi-yarismasi/pull/4) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
+5. 💪 Opened PR [#4](https://github.com/dikeckaan/bilgi-yarismasi/pull/4) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
+6. 💪 Opened PR [#3](https://github.com/dikeckaan/bilgi-yarismasi/pull/3) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
 <!--END_SECTION:activity-->
 
 ## 💖 Support
