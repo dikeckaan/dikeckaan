@@ -156,12 +156,12 @@ Turn a pocket 5G MiFi into a real Linux box: full distro, your own packages, VPN
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#12904](https://github.com/hagezi/dns-blocklists/issues/12904) in [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists)
-2. ❗ Opened issue [#5](https://github.com/jbaggs/doh-intel/issues/5) in [jbaggs/doh-intel](https://github.com/jbaggs/doh-intel)
-3. 🎉 Merged PR [#3](https://github.com/dikeckaan/bilgi-yarismasi/pull/3) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
-4. 🎉 Merged PR [#4](https://github.com/dikeckaan/bilgi-yarismasi/pull/4) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
-5. 💪 Opened PR [#4](https://github.com/dikeckaan/bilgi-yarismasi/pull/4) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
-6. 💪 Opened PR [#3](https://github.com/dikeckaan/bilgi-yarismasi/pull/3) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
+1. 💪 Opened PR [#1](https://github.com/dikeckaan/simit-savaslari/pull/1) in [dikeckaan/simit-savaslari](https://github.com/dikeckaan/simit-savaslari)
+2. 🗣 Commented on [#7](https://github.com/dikeckaan/bilgi-yarismasi/pull/7#issuecomment-7862004118) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
+3. 💪 Opened PR [#7](https://github.com/dikeckaan/bilgi-yarismasi/pull/7) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
+4. 💪 Opened PR [#6](https://github.com/dikeckaan/bilgi-yarismasi/pull/6) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
+5. 💪 Opened PR [#5](https://github.com/dikeckaan/bilgi-yarismasi/pull/5) in [dikeckaan/bilgi-yarismasi](https://github.com/dikeckaan/bilgi-yarismasi)
+6. ❗ Opened issue [#12904](https://github.com/hagezi/dns-blocklists/issues/12904) in [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists)
 <!--END_SECTION:activity-->
 
 ## 💖 Support
