@@ -156,12 +156,12 @@ Turn a pocket 5G MiFi into a real Linux box: full distro, your own packages, VPN
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#588](https://github.com/dikeckaan/mu300-linux/pull/588#issuecomment-7873777657) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
-2. 🎉 Merged PR [#605](https://github.com/dikeckaan/mu300-linux/pull/605) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
-3. 🎉 Merged PR [#588](https://github.com/dikeckaan/mu300-linux/pull/588) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
-4. ❌ Closed PR [#588](https://github.com/dikeckaan/mu300-linux/pull/588) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
-5. 🗣 Commented on [#509](https://github.com/dikeckaan/mu300-linux/pull/509#issuecomment-7873632333) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
-6. 🎉 Merged PR [#509](https://github.com/dikeckaan/mu300-linux/pull/509) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
+1. 🎉 Merged PR [#611](https://github.com/dikeckaan/mu300-linux/pull/611) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
+2. 💪 Opened PR [#611](https://github.com/dikeckaan/mu300-linux/pull/611) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
+3. 🎉 Merged PR [#610](https://github.com/dikeckaan/mu300-linux/pull/610) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
+4. 💪 Opened PR [#610](https://github.com/dikeckaan/mu300-linux/pull/610) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
+5. 🎉 Merged PR [#609](https://github.com/dikeckaan/mu300-linux/pull/609) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
+6. 💪 Opened PR [#609](https://github.com/dikeckaan/mu300-linux/pull/609) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
 <!--END_SECTION:activity-->
 
 ## 💖 Support
