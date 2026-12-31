@@ -62,7 +62,7 @@ Turn a pocket 5G MiFi into a real Linux box: full distro, your own packages, VPN
 <!-- TOP-REPOS:START -->
 | # | Project | Description | ⭐ Stars | 🍴 Forks | Language |
 |:-:|---|---|:-:|:-:|---|
-| 1 | [**mu300-linux**](https://github.com/dikeckaan/mu300-linux) | Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc… | 1244 | 202 | C |
+| 1 | [**mu300-linux**](https://github.com/dikeckaan/mu300-linux) | Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc… | 1248 | 203 | C |
 | 2 | [**zte-f50-toolkit**](https://github.com/dikeckaan/zte-f50-toolkit) | ZTE F50 (5G MiFi) flashing toolkit — B09 downgrade, root, BL unlock, IMEI patch. Built on a custom spd_dump f… | 65 | 13 | C |
 | 3 | [**mu300-linux-vpn**](https://github.com/dikeckaan/mu300-linux-vpn) | VPN toolkit for MU300 Linux (ZTE F50 / U30 Air): one command for Xray, sing-box, mihomo, WireGuard and OpenVP… | 28 | 3 | Python |
 | 4 | [**mu5358-linux**](https://github.com/dikeckaan/mu5358-linux) | OpenWrt on the ZTE U30 Pro (MU5358, UMS9632) 5G hotspot, next to Android, with its round screen as a control… | 19 | 2 | C |
@@ -145,8 +145,8 @@ Turn a pocket 5G MiFi into a real Linux box: full distro, your own packages, VPN
 ## 🕒 Recently updated
 
 <!-- RECENT:START -->
-- [**dikeckaan.github.io**](https://github.com/dikeckaan/dikeckaan.github.io) — my web site <sub>· updated 2026-12-30</sub>
-- [**easy-vphone**](https://github.com/dikeckaan/easy-vphone) — Native macOS GUI for vphone-cli with VM management and an integrated IPA library <sub>· updated 2026-12-30</sub>
+- [**dikeckaan.github.io**](https://github.com/dikeckaan/dikeckaan.github.io) — my web site <sub>· updated 2026-12-31</sub>
+- [**easy-vphone**](https://github.com/dikeckaan/easy-vphone) — Native macOS GUI for vphone-cli with VM management and an integrated IPA library <sub>· updated 2026-12-31</sub>
 - [**gta6-trainer**](https://github.com/dikeckaan/gta6-trainer) — GTA VI trainer for my own PS5 (data only) <sub>· updated 2026-12-28</sub>
 - [**simit-savaslari**](https://github.com/dikeckaan/simit-savaslari) — Boğaz'da geçen 2B tarayıcı aksiyon oyunu <sub>· updated 2026-12-26</sub>
 - [**bilgi-yarismasi**](https://github.com/dikeckaan/bilgi-yarismasi) — Türkçe çok oyunculu bilgi yarışması ve Zortlama (blöf) oyunu — FastAPI + vanilla JS, kuru… <sub>· updated 2026-12-26</sub>
