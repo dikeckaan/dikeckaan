@@ -156,12 +156,12 @@ Turn a pocket 5G MiFi into a real Linux box: full distro, your own packages, VPN
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [GTA6 Trainer v1.0 (PS5, GTA VI 01.003.001)](https://github.com/dikeckaan/gta6-trainer/releases/tag/v1.0) in [dikeckaan/gta6-trainer](https://github.com/dikeckaan/gta6-trainer)
-2. 🎉 Merged PR [#611](https://github.com/dikeckaan/mu300-linux/pull/611) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
-3. 💪 Opened PR [#611](https://github.com/dikeckaan/mu300-linux/pull/611) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
-4. 🎉 Merged PR [#610](https://github.com/dikeckaan/mu300-linux/pull/610) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
-5. 💪 Opened PR [#610](https://github.com/dikeckaan/mu300-linux/pull/610) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
-6. 🎉 Merged PR [#609](https://github.com/dikeckaan/mu300-linux/pull/609) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
+1. 💪 Opened PR [#2](https://github.com/dikeckaan/evren-army/pull/2) in [dikeckaan/evren-army](https://github.com/dikeckaan/evren-army)
+2. 🚀 Published release [GTA6 Trainer v1.0 (PS5, GTA VI 01.003.001)](https://github.com/dikeckaan/gta6-trainer/releases/tag/v1.0) in [dikeckaan/gta6-trainer](https://github.com/dikeckaan/gta6-trainer)
+3. 🎉 Merged PR [#611](https://github.com/dikeckaan/mu300-linux/pull/611) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
+4. 💪 Opened PR [#611](https://github.com/dikeckaan/mu300-linux/pull/611) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
+5. 🎉 Merged PR [#610](https://github.com/dikeckaan/mu300-linux/pull/610) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
+6. 💪 Opened PR [#610](https://github.com/dikeckaan/mu300-linux/pull/610) in [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux)
 <!--END_SECTION:activity-->
 
 ## 💖 Support
